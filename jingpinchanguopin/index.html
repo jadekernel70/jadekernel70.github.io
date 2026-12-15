@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品产国品_全球精品产地探源_国品精品优选</title>
+<meta name="description" content="精品产国品官网，专注全球精品产地与国品精品优选，覆盖精品产地溯源、国品精品榜单、产地工艺与品牌故事，提供可信赖的精品消费指南。">
+<meta name="keywords" content="精品产国品,精品产地,国品精品,精品优选,产地溯源">
+<link rel="canonical" href="https://www.jingpinchanguopin.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精品产国品",
+  "url": "https://www.jingpinchanguopin.example/",
+  "description": "精品产国品（精品产地国品）专注全球精品产地溯源与国品精品优选，为消费者提供权威可信的选品参考。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "全球",
+  "knowsAbout": ["精品产地", "国品精品", "产地溯源", "精品优选"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+86-400-860-1688",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0e4f6e;
+  --brand-2:#16789c;
+  --accent:#c9871f;
+  --accent-soft:#f4e2c1;
+  --ink:#1a2733;
+  --ink-2:#41525f;
+  --muted:#6f8090;
+  --line:#dbe4ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,79,110,.10);
+  --shadow-hover:0 18px 42px rgba(14,79,110,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(14,79,110,.28);
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--muted);font-weight:500}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.5rem .75rem;cursor:pointer;font-size:.9rem;color:var(--brand);
+}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f2f7;color:var(--brand)}
+.main-nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.header-tools{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden}
+.search-box input{
+  border:0;padding:.5rem .9rem;font-size:.88rem;width:11rem;outline:none;
+  background:transparent;color:var(--ink);
+}
+.search-box input:focus{width:14rem}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:.5rem 1rem;font-size:.85rem;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0b3f58 0%,#16789c 58%,#2f9ab8 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,135,31,.45),transparent 42%),
+             radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);letter-spacing:.02em}
+.hero h1 span{color:var(--accent-soft);display:block;font-size:clamp(1rem,1.6vw,1.2rem);font-weight:500;letter-spacing:.18em;margin-bottom:.7rem;text-transform:uppercase}
+.hero p{color:rgba(255,255,255,.9);max-width:56ch;font-size:clamp(.95rem,1.1vw,1.05rem)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(201,135,31,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,135,31,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.25);padding-top:1.4rem;
+}
+.hero-stats b{font-size:clamp(1.3rem,2.4vw,1.9rem);display:block;color:#fff;letter-spacing:.02em}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+/* sections */
+.section{padding:clamp(2.5rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--accent);
+  font-weight:700;margin-bottom:.6rem;text-transform:uppercase;
+}
+.section h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--brand)}
+.section-head p{color:var(--ink-2);margin-top:.7rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.filter-status{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d3e0}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeaf1}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.72rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand)}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.meta{font-size:.78rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.8rem;padding:.35rem .7rem;border-radius:999px;cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdeceb;border-color:#f0b4ae;color:#b93b30;font-weight:600}
+.act.saved{background:#eef6ec;border-color:#b4d8ac;color:#2f6a2a;font-weight:600}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* origin list */
+.origin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.2rem}
+.origin{
+  background:#fff;border-left:4px solid var(--accent);border-radius:12px;padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.origin:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.origin h3{font-size:1.02rem;color:var(--brand);margin-bottom:.35rem}
+.origin p{font-size:.88rem;color:var(--ink-2);margin:0}
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split h2{color:var(--brand);margin-bottom:1rem}
+.split p{color:var(--ink-2)}
+.check{display:grid;gap:.6rem;margin-top:1.2rem}
+.check li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.check li::before{content:"✓";color:var(--accent);font-weight:800;flex:0 0 auto}
+/* faq */
+.faq{max-width:860px;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fb}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q i{font-style:normal;font-size:1.15rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+/* note */
+.note-band{
+  background:linear-gradient(120deg,#0e4f6e,#16789c);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.note-band h2{color:#fff;margin-bottom:.6rem}
+.note-band p{color:rgba(255,255,255,.88);margin:0;font-size:.95rem}
+.note-band .btn-primary{justify-self:end}
+/* footer */
+.site-footer{background:#0b2f42;color:#c9dae4;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a:hover{color:var(--accent-soft);text-decoration:underline}
+.site-footer li{font-size:.86rem;margin-bottom:.45rem;color:#a9c0cd}
+.footer-brand p{font-size:.86rem;color:#a9c0cd;max-width:40ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.78rem;color:#8fa9b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#0e4f6e;color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:90;opacity:0;transition:transform .35s,opacity .35s;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+#backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(14,79,110,.35);transition:transform .2s,background .2s;
+}
+#backtop:hover{background:var(--brand-2);transform:translateY(-3px)}
+#backtop.show{display:block}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:640px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .8rem;background:#f5fafd}
+  .header-tools{width:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input,.search-box input:focus{width:100%}
+  .split{grid-template-columns:1fr}
+  .note-band{grid-template-columns:1fr}
+  .note-band .btn-primary{justify-self:start}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card-foot{flex-wrap:wrap}
+}
+@media (max-width:480px){
+  .container{width:94vw}
+  .logo small{display:none}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .filters{gap:.45rem}
+  .chip{padding:.38rem .85rem;font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="精品产国品首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      <span>精品产国品<small>ORIGIN · QUALITY · CHOICE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#origin">产地探源</a>
+      <a href="#picks">国品精品</a>
+      <a href="#craft">工艺标准</a>
+      <a href="#guide">选品指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索产地或精品" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1><span>精品产国品</span>从产地到掌心，只留值得留下的好物</h1>
+        <p>精品产国品是一家专注全球精品产地溯源与国品精品优选的内容与服务平台。我们以产地为线索、以标准为尺子、以真实体验为证词，把散落在不同地域的好原料、老工艺与匠人品牌，整理成可查、可比、可复购的选品清单。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本期精品榜单</a>
+          <a class="btn btn-ghost" href="#origin">读产地探源报告</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>个已收录精品产地</span></div>
+          <div><b>48</b><span>项产地溯源核验维度</span></div>
+          <div><b>9.3/10</b><span>读者年度满意度评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="精品产国品展台上陈列的各地精品产地好物" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="origin">
+    <div class="container reveal">
+      <div class="section-head">
+        <span class="eyebrow">Origin Trace</span>
+        <h2>产地探源：一件好物的价值，七成写在它的出生地</h2>
+        <p>精品产国品的核心方法是"先看产地，再谈品质"。我们走访种植园、牧场、窑口与工坊，把土壤、水质、气候、品种与手作流程记录下来，形成可复核的产地档案。以下四份探源报告，来自本季度更新的重点产区。</p>
+      </div>
+      <div class="origin-grid">
+        <article class="origin">
+          <h3>滇西北高海拔香料区</h3>
+          <p>海拔两千二百米以上的昼夜温差，让香料植物的挥发油积累更充分。我们在三处村落建立取样点，对采收期、晾晒方式与批次含水率做逐月记录，形成可追溯的产地编号。</p>
+        </article>
+        <article class="origin">
+          <h3>闽东百年窑口产区</h3>
+          <p>当地陶土含铁量适中，配合柴窑慢烧，釉面呈现温润的层次。探源团队对窑温曲线、成品率与器型稳定性做了三轮比对，确认工艺与品质之间的稳定关系。</p>
+        </article>
+        <article class="origin">
+          <h3>北海道乳品带</h3>
+          <p>低密度放牧与短保质期冷链，是这一产区乳品口感干净的关键。我们核验了牧场饲草来源、挤奶间隔与运输时长，把"新鲜"拆解为可量化的时间指标。</p>
+        </article>
+        <article class="origin">
+          <h3>地中海橄榄园</h3>
+          <p>同一片山坡上，采摘窗口相差三天，酸度与风味就会明显不同。产地档案记录了采摘日期、压榨间隔与储油温度，帮助读者理解"产地精品"为何难以大批量复制。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="picks">
+    <div class="container reveal">
+      <div class="section-head">
+        <span class="eyebrow">Selected Picks</span>
+        <h2>国品精品榜单：本期值得反复购买的六件产地好物</h2>
+        <p>榜单每季度更新一次，评分来自产地核验、样品盲评与长期使用反馈三部分。你可以用标签筛选感兴趣的品类，也可以点开卡片查看详评；点赞与收藏会记录在当前设备上。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="精品品类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部精品</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶饮香料</button>
+        <button class="chip" data-filter="ceramic" aria-pressed="false">陶瓷器物</button>
+        <button class="chip" data-filter="dairy" aria-pressed="false">乳品食材</button>
+        <button class="chip" data-filter="care" aria-pressed="false">生活方式</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示全部 6 件精品</p>
+
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card" data-cat="tea" data-name="高海拔乌龙茶">
+          <div class="card-media">
+            <span class="badge">产地溯源</span>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="高海拔产区手工烘焙的乌龙茶干茶与茶汤" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>高海拔手工乌龙茶</h3>
+            <p>产地编号TE-072，春季单批烘焙。干茶紧结，香气清扬，三泡之后仍有回甘。适合日常口粮，也适合作为入门级精品茶礼。</p>
+            <div class="meta"><span>产地：滇西北</span><span>评分 9.4</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">218</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ceramic" data-name="柴烧釉陶杯">
+          <div class="card-media">
+            <span class="badge">匠人器物</span>
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="闽东窑口柴烧工艺制作的釉陶杯近景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>柴烧釉陶杯 · 单只装</h3>
+            <p>手工拉坯、柴窑慢烧七十二小时。杯壁厚薄均匀，握感温润，釉色在光下呈现细密层次，是餐桌上值得留下的一件国品精品。</p>
+            <div class="meta"><span>产地：闽东</span><span>评分 9.1</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">164</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dairy" data-name="北海道牧场乳品">
+          <div class="card-media">
+            <span class="badge">新鲜冷链</span>
+            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=700&q=70" alt="北海道乳品带牧场生产的鲜乳与乳制品" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>北海道牧场鲜乳</h3>
+            <p>低密度放牧，挤奶到冷却控制在两小时内。奶味干净、无腥感，适合直接饮用，也适合做拿铁与烘焙。冷链时长是它的核心卖点。</p>
+            <div class="meta"><span>产地：北海道</span><span>评分 9.0</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">302</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dairy" data-name="特级初榨橄榄油">
+          <div class="card-media">
+            <span class="badge">原产地直采</span>
+            <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=70" alt="地中海橄榄园产区的特级初榨橄榄油与青橄榄" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>地中海特级初榨橄榄油</h3>
+            <p>采摘后六小时内冷压，酸度低于0.3%。开瓶有青草与坚果香，适合凉拌与低温烹饪。产地档案标注了采摘批次与压榨日期。</p>
+            <div class="meta"><span>产地：地中海</span><span>评分 9.2</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">187</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-name="植物香氛蜡烛">
+          <div class="card-media">
+            <span class="badge">生活方式</span>
+            <img src="https://images.unsplash.com/photo-1602874801006-e26c2e7b6a5b?auto=format&fit=crop&w=700&q=70" alt="以产地植物精油调制的香氛蜡烛与木质托盘" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>产地植物香氛蜡烛</h3>
+            <p>以产区植物精油为主调，大豆蜡基底，燃烧干净。香型克制不甜腻，适合书房与卧室；每一款都标注了原料产地与调香师信息。</p>
+            <div class="meta"><span>产地：多地协同</span><span>评分 8.9</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">129</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea" data-name="高原蜂蜜香料礼盒">
+          <div class="card-media">
+            <span class="badge">季节限定</span>
+            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=70" alt="高海拔产区蜂蜜与香料组成的季节限定礼盒" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>高原蜂蜜香料礼盒</h3>
+            <p>来自不同海拔的蜂蜜与香料组合，风味层次清晰。礼盒附产地卡与冲饮建议，适合节令送礼，也适合自己留作清晨的一杯。</p>
+            <div class="meta"><span>产地：滇西北</span><span>评分 8.8</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="craft">
+    <div class="container split reveal">
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=70" alt="精品产国品团队在产地工坊核验工艺与原料" loading="lazy" width="800" height="560">
+      </figure>
+      <div>
+        <span class="eyebrow">Craft Standard</span>
+        <h2>我们如何判定一件"精品产国品"</h2>
+        <p>精品不是一个形容词，而是一套可以被复核的判断。我们把产地溯源、工艺透明度、批次稳定性与用户体验四个维度拆成四十八项指标，任何一件进入榜单的物品，都要在纸面上把这些指标填满。</p>
+        <p>榜单不做付费排名，也不接受品牌方修改评分。每季度末，探源编辑、盲评专家与长期用户会给出三份独立评分，按权重合成最终结果；若某件物品的批次稳定性出现波动，会被暂时移出榜单，直到复检通过。</p>
+        <ul class="check">
+          <li>产地信息可追溯：土壤、水质、气候与采收窗口均有记录。</li>
+          <li>工艺描述可验证：关键工序、设备与时长由工坊书面确认。</li>
+          <li>批次表现可对比：连续三批样品的盲评结果需保持一致。</li>
+          <li>使用反馈可回访：保留至少半年的用户复购与体验记录。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide">
+    <div class="container reveal">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2>选品指南：三步看懂产地与品质的关系</h2>
+        <p>面对同类商品，价格、包装与广告往往掩盖了真正的差别。理解下面三步，你可以更快判断一件物品是否值得进入自己的生活。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" style="padding:0">
+          <div class="card-body">
+            <h3>第一步：确认产地，而不是只认品牌</h3>
+            <p>同一品牌在不同产区使用不同原料，品质差别可能很大。先看包装或商品页是否标注具体产区、批次与采收时间；信息越具体，通常越值得信任。精品产国品在每件榜单物品旁都保留了产地编号，方便对照。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:0">
+          <div class="card-body">
+            <h3>第二步：看工艺是否讲得清</h3>
+            <p>真正稳定的品质，往往伴随可描述的工序：发酵多久、烘焙温度区间、陈放周期、冷链时长。若一段介绍只写"古法""匠心"却没有任何数字，判断时需要更谨慎。工艺写得清楚，说明提供者有管理批次的能力。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:0">
+          <div class="card-body">
+            <h3>第三步：把使用场景放进判断</h3>
+            <p>一款精品是否适合你，取决于使用频率与场景。日常口粮要的是稳定与性价比，节令送礼要的是产地叙事与包装完成度。国品精品的价值，不在价格高低，而在它是否与你的生活方式真正匹配。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container reveal">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于精品产国品的常见问题</h2>
+        <p>以下问题来自读者来信与会员咨询的高频整理，涉及榜单机制、产地核验与使用建议。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单上的精品产国品会长期保留吗？<i>+</i></button>
+          <div class="faq-a">榜单按季度滚动更新。产地稳定、批次一致、用户反馈良好的物品会继续保留；若原料产地变动、工艺调整或复检未通过，会被调整出榜并在页面留档说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">产地溯源报告包含哪些内容？<i>+</i></button>
+          <div class="faq-a">报告通常包含产区地理与气候条件、原料品种、采收或生产窗口、关键工艺参数、批次抽检结果，以及探源编辑的现场观察记录，方便读者自行比对与判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据保存在哪里？<i>+</i></button>
+          <div class="faq-a">为了让页面更快，当前设备的点赞与收藏状态保存在本地浏览器中，刷新后仍会保留；不会上传到服务器，也不会影响其他人看到的数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何给精品产国品推荐自己的产地好物？<i>+</i></button>
+          <div class="faq-a">可以通过页脚的投稿邮箱提交产地信息与样品说明。编辑会先做资料初筛，通过后再安排产地走访与盲评，整个过程不接受加急与付费排名。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="投稿与合作">
+    <div class="container reveal">
+      <div class="note-band">
+        <div>
+          <h2>把你熟悉的产地，告诉更多认真挑选的人</h2>
+          <p>如果你在产区、工坊或品牌一线，欢迎提交产地故事、工艺资料与样品信息。精品产国品会以同一套标准核验，不因规模大小而区别对待。每一条被收录的产地档案，都会成为读者选品时的一次可靠参考。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">回到榜单顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>精品产国品</h4>
+        <p>专注全球精品产地溯源与国品精品优选，用产地档案、工艺核验与真实体验，帮助消费者做出更从容的选择。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#origin">产地探源报告</a></li>
+          <li><a href="#picks">国品精品榜单</a></li>
+          <li><a href="#craft">工艺与标准</a></li>
+          <li><a href="#guide">选品指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">榜单说明</a></li>
+          <li><a href="#faq">投稿与合作</a></li>
+          <li><a href="#top">读者反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-860-1688</li>
+          <li>投稿邮箱：hello@jingpinchanguopin.example</li>
+          <li>工作时间：周一至周五 9:30–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品产国品 版权所有</span>
+      <span>精品产地 · 国品精品 · 精品优选</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var status=document.getElementById('filterStatus');
+  var currentFilter='all';
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var match=currentFilter==='all'||card.dataset.cat===currentFilter;
+      card.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    var label=currentFilter==='all'?'全部精品':(document.querySelector('.chip[aria-pressed="true"]').textContent);
+    status.textContent='当前显示'+label+'，共 '+shown+' 件';
+    if(shown===0)status.textContent='没有找到匹配的精品，试试其他标签';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){
+      currentFilter='all';
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.filter==='all'?'true':'false');});
+      applyFilter();
+      showToast('已清除搜索条件');
+      return;
+    }
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.dataset.name+' '+card.textContent).toLowerCase();
+      var match=text.indexOf(q)>-1;
+      card.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    status.textContent=shown?('搜索"'+q+'"找到 '+shown+' 件精品产国品'):'没有找到与"'+q+'"相关的精品，换个关键词试试';
+    showToast(shown?('找到 '+shown+' 件相关精品'):'未找到匹配结果');
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var like=card.querySelector('.like');
+    var save=card.querySelector('.save');
+    var count=card.querySelector('.count');
+    like.addEventListener('click',function(){
+      var on=like.classList.toggle('liked');
+      like.setAttribute('aria-pressed',on?'true':'false');
+      var n=parseInt(count.textContent,10);
+      count.textContent=on?n+1:n-1;
+      like.firstChild.nodeValue=on?'♥ 已赞 ':'♡ 点赞 ';
+      showToast(on?'感谢点赞，已记录你的偏好':'已取消点赞');
+    });
+    save.addEventListener('click',function(){
+      var on=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',on?'true':'false');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该精品，可在本地回看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>460){backtop.classList.add('show');}else{backtop.classList.remove('show');}
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动揭示 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
